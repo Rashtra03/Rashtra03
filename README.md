@@ -1,18 +1,113 @@
-# 💫 About Me:
-Hi there, I'm Rashtra 👋<br><br>🌐 Frontend Developer | ECE Student | Open Source Contributor<br><br>I'm a passionate frontend developer with a solid grip on the React ecosystem, currently expanding into full stack. I love building clean, functional web apps and working on real-world problems.<br><br>👨‍💻 About Me<br><br>🌱 Currently learning Backend — Node.js, Express.js, PostgreSQL<br>⚡ Frontend  — React · Tailwind CSS · React Router · Axios<br>🤝 Contributor at GSSoC 2026<br>🔧 Also into Embedded Systems — ESP32, 8051, 8085/8086<br>📫 Reach me at: krashtrabhushan@email.com
+<div align="center">
 
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:6d28d9,100:a855f7&height=210&section=header&text=Rashtra%20Bhushan%20Kumar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20in%20the%20making%20%7C%20ECE%20%2727&descAlignY=58&descSize=17)
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/Rashtra Bhushan](https://www.linkedin.com/in/rashtra-bhushan-694314299/)) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:krashtrabhushan@gmail.com) 
+[![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=620&lines=React+%2B+TypeScript+frontend+developer;Building+with+FastAPI+and+Node.js;Exploring+AI+agents+and+WebGL;Connecting+hardware+with+software+using+ESP32)](https://rashtrab.vercel.app)
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Rashtra03&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Rashtra03&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rashtra03&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6d28d9?style=for-the-badge&logo=vercel&logoColor=white)](https://rashtrab.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rashtra-bhushan-694314299/)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krashtrabhushan@gmail.com)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Rashtra03&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About me
+
+```ts
+const rashtra = {
+  role: "Frontend developer growing into full stack",
+  education: "B.Tech, Electronics & Communication Engineering (2027)",
+  learning: ["Node.js", "Express", "PostgreSQL"],
+  openSource: "GSSoC 2026",
+  openTo: "Software and full-stack opportunities",
+};
+```
+
+## 🚀 Featured projects
+
+<details open>
+<summary><b>🔍 RepoScope</b>: judges code quality using evidence, not appearances</summary>
+<br>
+
+Built for the micro1 Agentic Workflows Hackathon. It runs real build, test and lint checks, then has a second model pass verify the verdict.
+
+```mermaid
+flowchart LR
+    A[Repository] --> B[Inspector<br/>6 tools]
+    B --> C[Judge<br/>LLM scoring]
+    C --> D[Verifier<br/>fact-check]
+    D --> E[Quality report]
+```
+
+`Python` `Gemini API` · [View code →](https://github.com/Rashtra03/RepoScope)
+
+</details>
+
+<details>
+<summary><b>🍔 Campus Bites</b>: campus food ordering with online payments</summary>
+<br>
+
+A full-stack ordering app with a React frontend, FastAPI backend and Razorpay payments.
+
+`React` `Vite` `FastAPI` `Razorpay` · [View code →](https://github.com/Rashtra03/campus-bites)
+
+</details>
+
+<details>
+<summary><b>🌊 Fluid React</b>: interactive WebGL fluid effect</summary>
+<br>
+
+A browser experiment in real-time graphics.
+
+`React` `Three.js` `Vite` · [View code →](https://github.com/Rashtra03/fluid-react)
+
+</details>
+
+<details>
+<summary><b>🚗 Vehicle Tracking & Accident Detection</b>: final-year project (in progress)</summary>
+<br>
+
+An ESP32-based system for live location and accident alerts, currently being simulated in Wokwi.
+
+```mermaid
+flowchart LR
+    S[MPU6050 + GPS] --> M[ESP32]
+    M --> G[SIM800L]
+    G --> F[Backend + Firebase]
+    F --> P[Mobile app]
+```
+
+`ESP32` `Arduino` `Firebase` `React Native` · *Planned architecture*
+
+</details>
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+**Frontend**<br>
+![Frontend](https://skillicons.dev/icons?i=ts,js,react,tailwind,threejs,vite)
+
+**Backend & data**<br>
+![Backend](https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,postgres)
+
+**Languages, tools & hardware**<br>
+![Tools](https://skillicons.dev/icons?i=python,cpp,git,github,vercel,arduino)
+
+</div>
+
+## 📊 GitHub activity
+
+<div align="center">
+
+![Streak](https://streak-stats.demolab.com/?user=Rashtra03&theme=tokyonight&hide_border=true)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rashtra03/Rashtra03/output/snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Rashtra03/Rashtra03/output/snake.svg">
+</picture>
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:6d28d9,100:a855f7&height=110&section=footer)
+
+</div>
