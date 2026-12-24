@@ -1,8 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:6d28d9,100:a855f7&height=210&section=header&text=Rashtra%20Bhushan%20Kumar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20in%20the%20making%20%7C%20ECE%20%2727&descAlignY=58&descSize=17)
-
-[![Typing intro](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=620&lines=React+%2B+TypeScript+frontend+developer;Building+with+FastAPI+and+Node.js;Exploring+AI+agents+and+WebGL;Connecting+hardware+with+software+using+ESP32)](https://rashtrab.vercel.app)
+<img src="./hero.svg" width="100%" alt="Rashtra Bhushan Kumar, full-stack developer and ECE student">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6d28d9?style=for-the-badge&logo=vercel&logoColor=white)](https://rashtrab.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rashtra-bhushan-694314299/)
@@ -82,6 +80,11 @@ flowchart LR
 
 </details>
 
+## ⚡ Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
 ## 🛠️ Tech stack
 
 <div align="center">
@@ -107,6 +110,8 @@ flowchart LR
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rashtra03/Rashtra03/output/snake-dark.svg">
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/Rashtra03/Rashtra03/output/snake.svg">
 </picture>
+
+![3D contributions](./profile-3d-contrib/profile-night-rainbow.svg)
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:312e81,50:6d28d9,100:a855f7&height=110&section=footer)
 
