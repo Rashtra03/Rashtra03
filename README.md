@@ -105,6 +105,10 @@ flowchart LR
 
 </div>
 
+## 🏅 Badges
+
+[![An image of @rashtra03's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/rashtra03)](https://holopin.io/@rashtra03)
+
 ## 📊 GitHub activity
 
 <div align="center">
