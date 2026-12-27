@@ -83,11 +83,11 @@ flowchart LR
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#152](https://github.com/kismatkumari56/MyPersonalAssistant/issues/152#issuecomment-8073483175) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
-2. 🗣 Commented on [#151](https://github.com/kismatkumari56/MyPersonalAssistant/issues/151#issuecomment-8073480832) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
-3. 🗣 Commented on [#150](https://github.com/kismatkumari56/MyPersonalAssistant/issues/150#issuecomment-8073478861) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
-4. 🗣 Commented on [#149](https://github.com/kismatkumari56/MyPersonalAssistant/issues/149#issuecomment-8073477094) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
-5. 🗣 Commented on [#148](https://github.com/kismatkumari56/MyPersonalAssistant/issues/148#issuecomment-8073328521) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
+1. 🎉 Merged PR [#196](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/196) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
+2. 🗣 Commented on [#196](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/196#issuecomment-8092990136) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
+3. 🎉 Merged PR [#197](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/197) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
+4. 💪 Opened PR [#197](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/197) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
+5. 💪 Opened PR [#196](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/196) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
 <!--END_SECTION:activity-->
 
 ## 🛠️ Tech stack
