@@ -62,9 +62,6 @@ A browser experiment in real-time graphics.
 
 </details>
 
-<details>
-
-
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
