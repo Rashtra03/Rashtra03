@@ -83,11 +83,11 @@ flowchart LR
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#196](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/196) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
-2. 🗣 Commented on [#196](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/196#issuecomment-8092990136) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
-3. 🎉 Merged PR [#197](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/197) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
-4. 💪 Opened PR [#197](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/197) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
-5. 💪 Opened PR [#196](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/196) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
+1. 🎉 Merged PR [#161](https://github.com/kismatkumari56/MyPersonalAssistant/pull/161) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
+2. 🎉 Merged PR [#160](https://github.com/kismatkumari56/MyPersonalAssistant/pull/160) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
+3. 💪 Opened PR [#161](https://github.com/kismatkumari56/MyPersonalAssistant/pull/161) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
+4. 🎉 Merged PR [#159](https://github.com/kismatkumari56/MyPersonalAssistant/pull/159) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
+5. 💪 Opened PR [#160](https://github.com/kismatkumari56/MyPersonalAssistant/pull/160) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
 <!--END_SECTION:activity-->
 
 ## 🛠️ Tech stack
