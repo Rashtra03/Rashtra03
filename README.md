@@ -63,22 +63,7 @@ A browser experiment in real-time graphics.
 </details>
 
 <details>
-<summary><b>🚗 Vehicle Tracking & Accident Detection</b>: final-year project (in progress)</summary>
-<br>
 
-An ESP32-based system for live location and accident alerts, currently being simulated in Wokwi.
-
-```mermaid
-flowchart LR
-    S[MPU6050 + GPS] --> M[ESP32]
-    M --> G[SIM800L]
-    G --> F[Backend + Firebase]
-    F --> P[Mobile app]
-```
-
-`ESP32` `Arduino` `Firebase` `React Native` · *Planned architecture*
-
-</details>
 
 ## ⚡ Recent activity
 
