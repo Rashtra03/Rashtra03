@@ -65,11 +65,11 @@ A browser experiment in real-time graphics.
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#161](https://github.com/kismatkumari56/MyPersonalAssistant/pull/161) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
-2. 🎉 Merged PR [#160](https://github.com/kismatkumari56/MyPersonalAssistant/pull/160) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
-3. 💪 Opened PR [#161](https://github.com/kismatkumari56/MyPersonalAssistant/pull/161) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
-4. 🎉 Merged PR [#159](https://github.com/kismatkumari56/MyPersonalAssistant/pull/159) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
-5. 💪 Opened PR [#160](https://github.com/kismatkumari56/MyPersonalAssistant/pull/160) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
+1. 🎉 Merged PR [#175](https://github.com/kismatkumari56/MyPersonalAssistant/pull/175) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
+2. 🎉 Merged PR [#177](https://github.com/kismatkumari56/MyPersonalAssistant/pull/177) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
+3. 🗣 Commented on [#13](https://github.com/GianlucaBave/murmury/issues/13#issuecomment-8173139940) in [GianlucaBave/murmury](https://github.com/GianlucaBave/murmury)
+4. 🎉 Merged PR [#178](https://github.com/kismatkumari56/MyPersonalAssistant/pull/178) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
+5. 💪 Opened PR [#178](https://github.com/kismatkumari56/MyPersonalAssistant/pull/178) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
 <!--END_SECTION:activity-->
 
 ## 🛠️ Tech stack
