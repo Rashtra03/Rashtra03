@@ -65,11 +65,11 @@ A browser experiment in real-time graphics.
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#175](https://github.com/kismatkumari56/MyPersonalAssistant/pull/175) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
-2. 🎉 Merged PR [#177](https://github.com/kismatkumari56/MyPersonalAssistant/pull/177) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
-3. 🗣 Commented on [#13](https://github.com/GianlucaBave/murmury/issues/13#issuecomment-8173139940) in [GianlucaBave/murmury](https://github.com/GianlucaBave/murmury)
-4. 🎉 Merged PR [#178](https://github.com/kismatkumari56/MyPersonalAssistant/pull/178) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
-5. 💪 Opened PR [#178](https://github.com/kismatkumari56/MyPersonalAssistant/pull/178) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
+1. 🗣 Commented on [#842](https://github.com/chhavikant03/Civic-Connect/issues/842#issuecomment-8184913068) in [chhavikant03/Civic-Connect](https://github.com/chhavikant03/Civic-Connect)
+2. 🎉 Merged PR [#1](https://github.com/Rashtra03/Dwaar/pull/1) in [Rashtra03/Dwaar](https://github.com/Rashtra03/Dwaar)
+3. 💪 Opened PR [#1](https://github.com/Rashtra03/Dwaar/pull/1) in [Rashtra03/Dwaar](https://github.com/Rashtra03/Dwaar)
+4. 🗣 Commented on [#53](https://github.com/priyanshiy1312-ui/Sprout/issues/53#issuecomment-8179940069) in [priyanshiy1312-ui/Sprout](https://github.com/priyanshiy1312-ui/Sprout)
+5. 🗣 Commented on [#54](https://github.com/priyanshiy1312-ui/Sprout/issues/54#issuecomment-8179936911) in [priyanshiy1312-ui/Sprout](https://github.com/priyanshiy1312-ui/Sprout)
 <!--END_SECTION:activity-->
 
 ## 🛠️ Tech stack
