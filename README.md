@@ -65,11 +65,11 @@ A browser experiment in real-time graphics.
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#842](https://github.com/chhavikant03/Civic-Connect/issues/842#issuecomment-8184913068) in [chhavikant03/Civic-Connect](https://github.com/chhavikant03/Civic-Connect)
-2. 🎉 Merged PR [#1](https://github.com/Rashtra03/Dwaar/pull/1) in [Rashtra03/Dwaar](https://github.com/Rashtra03/Dwaar)
-3. 💪 Opened PR [#1](https://github.com/Rashtra03/Dwaar/pull/1) in [Rashtra03/Dwaar](https://github.com/Rashtra03/Dwaar)
-4. 🗣 Commented on [#53](https://github.com/priyanshiy1312-ui/Sprout/issues/53#issuecomment-8179940069) in [priyanshiy1312-ui/Sprout](https://github.com/priyanshiy1312-ui/Sprout)
-5. 🗣 Commented on [#54](https://github.com/priyanshiy1312-ui/Sprout/issues/54#issuecomment-8179936911) in [priyanshiy1312-ui/Sprout](https://github.com/priyanshiy1312-ui/Sprout)
+1. 🎉 Merged PR [#214](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/214) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
+2. 💪 Opened PR [#214](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/214) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
+3. 💪 Opened PR [#212](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/212) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
+4. 🗣 Commented on [#199](https://github.com/kismatkumari56/MyPersonalAssistant/issues/199#issuecomment-8246326693) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
+5. 💪 Opened PR [#211](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/211) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
 <!--END_SECTION:activity-->
 
 ## 🛠️ Tech stack
