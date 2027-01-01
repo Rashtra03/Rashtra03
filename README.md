@@ -65,11 +65,11 @@ A browser experiment in real-time graphics.
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#214](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/214) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
-2. 💪 Opened PR [#214](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/214) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
-3. 💪 Opened PR [#212](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/212) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
-4. 🗣 Commented on [#199](https://github.com/kismatkumari56/MyPersonalAssistant/issues/199#issuecomment-8246326693) in [kismatkumari56/MyPersonalAssistant](https://github.com/kismatkumari56/MyPersonalAssistant)
-5. 💪 Opened PR [#211](https://github.com/kismatkumari56/AI-Resume-Analyzer/pull/211) in [kismatkumari56/AI-Resume-Analyzer](https://github.com/kismatkumari56/AI-Resume-Analyzer)
+1. 🗣 Commented on [#9](https://github.com/harshiverse/Urban-Air-Quality-Assistant/issues/9#issuecomment-8262132644) in [harshiverse/Urban-Air-Quality-Assistant](https://github.com/harshiverse/Urban-Air-Quality-Assistant)
+2. 🗣 Commented on [#11](https://github.com/Byte-Hunter1/MobZilla/issues/11#issuecomment-8262126627) in [Byte-Hunter1/MobZilla](https://github.com/Byte-Hunter1/MobZilla)
+3. 🗣 Commented on [#42](https://github.com/ShubhiySharma/prahari-ai-fake-identity-document-screening-system/issues/42#issuecomment-8262096002) in [ShubhiySharma/prahari-ai-fake-identity-document-screening-system](https://github.com/ShubhiySharma/prahari-ai-fake-identity-document-screening-system)
+4. 🗣 Commented on [#33](https://github.com/ShubhiySharma/prahari-ai-fake-identity-document-screening-system/issues/33#issuecomment-8262091765) in [ShubhiySharma/prahari-ai-fake-identity-document-screening-system](https://github.com/ShubhiySharma/prahari-ai-fake-identity-document-screening-system)
+5. 🗣 Commented on [#42](https://github.com/ShubhiySharma/prahari-ai-fake-identity-document-screening-system/issues/42#issuecomment-8262088281) in [ShubhiySharma/prahari-ai-fake-identity-document-screening-system](https://github.com/ShubhiySharma/prahari-ai-fake-identity-document-screening-system)
 <!--END_SECTION:activity-->
 
 ## 🛠️ Tech stack
