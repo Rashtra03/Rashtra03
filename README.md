@@ -65,11 +65,11 @@ A browser experiment in real-time graphics.
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#9](https://github.com/harshiverse/Urban-Air-Quality-Assistant/issues/9#issuecomment-8262132644) in [harshiverse/Urban-Air-Quality-Assistant](https://github.com/harshiverse/Urban-Air-Quality-Assistant)
-2. 🗣 Commented on [#11](https://github.com/Byte-Hunter1/MobZilla/issues/11#issuecomment-8262126627) in [Byte-Hunter1/MobZilla](https://github.com/Byte-Hunter1/MobZilla)
-3. 🗣 Commented on [#42](https://github.com/ShubhiySharma/prahari-ai-fake-identity-document-screening-system/issues/42#issuecomment-8262096002) in [ShubhiySharma/prahari-ai-fake-identity-document-screening-system](https://github.com/ShubhiySharma/prahari-ai-fake-identity-document-screening-system)
-4. 🗣 Commented on [#33](https://github.com/ShubhiySharma/prahari-ai-fake-identity-document-screening-system/issues/33#issuecomment-8262091765) in [ShubhiySharma/prahari-ai-fake-identity-document-screening-system](https://github.com/ShubhiySharma/prahari-ai-fake-identity-document-screening-system)
-5. 🗣 Commented on [#42](https://github.com/ShubhiySharma/prahari-ai-fake-identity-document-screening-system/issues/42#issuecomment-8262088281) in [ShubhiySharma/prahari-ai-fake-identity-document-screening-system](https://github.com/ShubhiySharma/prahari-ai-fake-identity-document-screening-system)
+1. 💪 Opened PR [#205](https://github.com/Kuldeeep18/gitcompare/pull/205) in [Kuldeeep18/gitcompare](https://github.com/Kuldeeep18/gitcompare)
+2. 🎉 Merged PR [#758](https://github.com/NAMAN-VERMA-02/wirecheck/pull/758) in [NAMAN-VERMA-02/wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck)
+3. 🎉 Merged PR [#639](https://github.com/HarshDubey23/SELLABLE/pull/639) in [HarshDubey23/SELLABLE](https://github.com/HarshDubey23/SELLABLE)
+4. 🗣 Commented on [#86](https://github.com/manishtiwari2/system-design-lab/pull/86#issuecomment-8288731742) in [manishtiwari2/system-design-lab](https://github.com/manishtiwari2/system-design-lab)
+5. 💪 Opened PR [#86](https://github.com/manishtiwari2/system-design-lab/pull/86) in [manishtiwari2/system-design-lab](https://github.com/manishtiwari2/system-design-lab)
 <!--END_SECTION:activity-->
 
 ## 🛠️ Tech stack
